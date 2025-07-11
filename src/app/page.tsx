@@ -47,16 +47,29 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       <main className="flex-grow">
-        <section className="text-center py-20 px-4 bg-accent/40">
-          <h1 className="font-headline text-4xl md:text-6xl mb-4 text-gray-900">
-            Pasteles Sin Gluten para Disfrutar Sin Culpa
-          </h1>
-          <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-700">
-            Recibe nuestro exclusivo libro de recetas para disfrutar de pasteles deliciosos y saludables, ¡sin comprometerte con la culpa!
-          </p>
-          <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-lg shadow-lg transform hover:scale-105 transition-transform duration-300 px-8 py-6">
-            Descargar mi copia
-          </Button>
+        <section className="relative text-center py-20 px-4 overflow-hidden">
+          <div className="absolute inset-0 z-0">
+            <Image
+              src="https://placehold.co/1920x1080.png"
+              alt="Bolo de fundo"
+              layout="fill"
+              objectFit="cover"
+              className="opacity-20"
+              data-ai-hint="cake background"
+            />
+            <div className="absolute inset-0 bg-accent/40"></div>
+          </div>
+          <div className="relative z-10">
+            <h1 className="font-headline text-4xl md:text-6xl mb-4 text-gray-900">
+              Pasteles Sin Gluten para Disfrutar Sin Culpa
+            </h1>
+            <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-700">
+              Recibe nuestro exclusivo libro de recetas para disfrutar de pasteles deliciosos y saludables, ¡sin comprometerte con la culpa!
+            </p>
+            <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-lg shadow-lg transform hover:scale-105 transition-transform duration-300 px-8 py-6">
+              Descargar mi copia
+            </Button>
+          </div>
         </section>
 
         <section className="py-16 px-4">
@@ -77,7 +90,7 @@ export default function Home() {
             <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center">
                 <div className="flex justify-center">
                     <Image
-                        src="https://placehold.co/600x400.png"
+                        src="https://firebasestorage.googleapis.com/v0/b/sin-culpa-sweets.appspot.com/o/e-book-cover.png?alt=media&token=86e08c69-2f22-4809-b78c-a1179d6b2c79"
                         alt="Deliciosos pasteles caseros sin gluten"
                         width={600}
                         height={400}
@@ -160,7 +173,7 @@ export default function Home() {
         <section className="py-16 px-4">
             <div className="container mx-auto flex flex-col md:flex-row items-center justify-center gap-8 max-w-4xl">
                 <Avatar className="w-32 h-32">
-                    <AvatarImage src="https://placehold.co/200x200.png" alt="Autora del libro" data-ai-hint="latina woman" />
+                    <AvatarImage src="https://firebasestorage.googleapis.com/v0/b/sin-culpa-sweets.appspot.com/o/author.png?alt=media&token=86e08c69-2f22-4809-b78c-a1179d6b2c79" alt="Autora del libro" data-ai-hint="latina woman" />
                     <AvatarFallback>SC</AvatarFallback>
                 </Avatar>
                 <div className="text-center md:text-left">
