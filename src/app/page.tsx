@@ -77,12 +77,12 @@ export default function Home() {
             <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center">
                 <div className="flex justify-center">
                     <Image
-                        src="https://placehold.co/400x533.png"
-                        alt="Pasteles Sin Gluten Ebook"
-                        width={400}
-                        height={533}
-                        className="rounded-lg shadow-2xl transform hover:rotate-2 transition-transform duration-300"
-                        data-ai-hint="ebook cover pastry"
+                        src="https://placehold.co/600x400.png"
+                        alt="Deliciosos pasteles caseros sin gluten"
+                        width={600}
+                        height={400}
+                        className="rounded-lg shadow-2xl"
+                        data-ai-hint="homemade cakes"
                     />
                 </div>
                 <div className="text-center md:text-left">
@@ -160,7 +160,7 @@ export default function Home() {
         <section className="py-16 px-4">
             <div className="container mx-auto flex flex-col md:flex-row items-center justify-center gap-8 max-w-4xl">
                 <Avatar className="w-32 h-32">
-                    <AvatarImage src="https://placehold.co/200x200.png" alt="Autora del libro" data-ai-hint="woman portrait smiling" />
+                    <AvatarImage src="https://placehold.co/200x200.png" alt="Autora del libro" data-ai-hint="latina woman" />
                     <AvatarFallback>SC</AvatarFallback>
                 </Avatar>
                 <div className="text-center md:text-left">
