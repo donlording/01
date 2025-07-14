@@ -8,7 +8,7 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ShieldCheck, Heart, Leaf, BookOpen, Star, Copyright, Mail, MessageCircle } from "lucide-react";
+import { ShieldCheck, Heart, Leaf, BookOpen, Star, Copyright, Mail, MessageCircle, Sparkles } from "lucide-react";
 
 const FeatureItem = ({ icon, title, children }: { icon: React.ReactNode, title: string, children: React.ReactNode }) => (
   <div className="flex flex-col items-center text-center p-4">
@@ -118,6 +118,25 @@ export default function Home() {
               <TestimonialCard name="Carlos M." testimonial="Finalmente puedo comer pastel de chocolate sin sentirme mal. ¡Las recetas son un salvavidas para mí!" />
               <TestimonialCard name="Luisa P." testimonial="Compré el libro sin muchas expectativas y me sorprendió. La calidad de las recetas es increíble. ¡Gracias!" />
             </div>
+          </div>
+        </section>
+        
+        <section className="py-16 px-4">
+          <div className="container mx-auto max-w-2xl">
+            <Card className="bg-white/80 border-2 border-primary shadow-2xl overflow-hidden">
+                <CardHeader className="text-center p-6 bg-primary/20">
+                    <Sparkles className="mx-auto h-12 w-12 text-primary" />
+                    <h2 className="font-headline text-3xl md:text-4xl text-gray-800 mt-2">¡Oferta Especial por Tiempo Limitado!</h2>
+                </CardHeader>
+                <CardContent className="p-8 text-center">
+                    <p className="text-2xl text-gray-500 line-through">De $10</p>
+                    <p className="font-headline text-6xl font-bold text-[#E5739D] my-2">Por solo $5</p>
+                    <p className="text-gray-600 mb-6">Consigue tu libro de recetas con un 50% de descuento. ¡No te lo pierdas!</p>
+                    <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-xl shadow-lg transform hover:scale-105 transition-transform duration-300 px-10 py-6 w-full">
+                        ¡Quiero mi E-book AHORA!
+                    </Button>
+                </CardContent>
+            </Card>
           </div>
         </section>
 
