@@ -50,7 +50,7 @@ export default function Home() {
         <section className="relative text-center py-20 px-4 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
-              src="https://placehold.co/1920x1080.png"
+              src="https://i.postimg.cc/j2cK87zH/Chat-GPT-Image-Jul-14-2025-07-38-52-AM.png"
               alt="Bolo de fundo"
               layout="fill"
               objectFit="cover"
