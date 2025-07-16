@@ -193,10 +193,10 @@ export default function Home() {
             <div className="container mx-auto flex flex-col md:flex-row items-center justify-center gap-8 max-w-4xl">
                 <Avatar className="w-32 h-32">
                     <AvatarImage src="https://i.postimg.cc/rmZhyyC1/Chat-GPT-Image-Jul-16-2025-07-15-54-AM.png" alt="Autora del libro" data-ai-hint="latina woman" />
-                    <AvatarFallback>SC</AvatarFallback>
+                    <AvatarFallback>CD</AvatarFallback>
                 </Avatar>
                 <div className="text-center md:text-left">
-                    <h2 className="font-headline text-2xl mb-2 text-gray-800">Sobre la Autora</h2>
+                    <h2 className="font-headline text-2xl mb-2 text-gray-800">Sobre la Autora - Clara Dulce</h2>
                     <p className="italic text-lg text-gray-700">
                     "Soy una apasionada de la cocina saludable, siempre buscando nuevas formas de disfrutar de los pasteles sin culpa. Este libro es el resultado de años de experimentación y amor por la repostería consciente."
                     </p>
