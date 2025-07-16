@@ -192,7 +192,7 @@ export default function Home() {
         <section className="py-16 px-4">
             <div className="container mx-auto flex flex-col md:flex-row items-center justify-center gap-8 max-w-4xl">
                 <Avatar className="w-32 h-32">
-                    <AvatarImage src="https://firebasestorage.googleapis.com/v0/b/sin-culpa-sweets.appspot.com/o/author.png?alt=media&token=86e08c69-2f22-4809-b78c-a1179d6b2c79" alt="Autora del libro" data-ai-hint="latina woman" />
+                    <AvatarImage src="https://i.postimg.cc/rmZhyyC1/Chat-GPT-Image-Jul-16-2025-07-15-54-AM.png" alt="Autora del libro" data-ai-hint="latina woman" />
                     <AvatarFallback>SC</AvatarFallback>
                 </Avatar>
                 <div className="text-center md:text-left">
