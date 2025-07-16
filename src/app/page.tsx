@@ -90,7 +90,7 @@ export default function Home() {
             <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center">
                 <div className="flex justify-center">
                     <Image
-                        src="https://firebasestorage.googleapis.com/v0/b/sin-culpa-sweets.appspot.com/o/e-book-cover.png?alt=media&token=86e08c69-2f22-4809-b78c-a1179d6b2c79"
+                        src="https://i.postimg.cc/rmZhyyC1/Chat-GPT-Image-Jul-16-2025-07-15-54-AM.png"
                         alt="Deliciosos pasteles caseros sin gluten"
                         width={600}
                         height={400}
