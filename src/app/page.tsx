@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
   Accordion,
   AccordionContent,
@@ -66,9 +67,11 @@ export default function Home() {
             <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-700">
               Recibe nuestro exclusivo libro de recetas para disfrutar de pasteles deliciosos y saludables, ¡sin comprometerte con la culpa!
             </p>
-            <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-lg shadow-lg transform hover:scale-105 transition-transform duration-300 px-8 py-6">
-              Descargar mi copia
-            </Button>
+            <Link href="https://pay.hotmart.com/N101068390H">
+                <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-lg shadow-lg transform hover:scale-105 transition-transform duration-300 px-8 py-6">
+                Descargar mi copia
+                </Button>
+            </Link>
           </div>
         </section>
 
@@ -132,9 +135,11 @@ export default function Home() {
                     <p className="text-2xl text-gray-500 line-through">De $10</p>
                     <p className="font-headline text-6xl font-bold text-[#E5739D] my-2">Por solo $5</p>
                     <p className="text-gray-600 mb-6">Consigue tu libro de recetas con un 50% de descuento. ¡No te lo pierdas!</p>
-                    <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-xl shadow-lg transform hover:scale-105 transition-transform duration-300 px-10 py-6 w-full">
-                        ¡Quiero mi E-book AHORA!
-                    </Button>
+                    <Link href="https://pay.hotmart.com/N101068390H">
+                        <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-xl shadow-lg transform hover:scale-105 transition-transform duration-300 px-10 py-6 w-full">
+                            ¡Quiero mi E-book AHORA!
+                        </Button>
+                    </Link>
                 </CardContent>
             </Card>
           </div>
@@ -209,9 +214,11 @@ export default function Home() {
             <h2 className="font-headline text-3xl md:text-5xl mb-6 text-gray-900">
               Desbloquea los secretos de los Pasteles Sin Gluten
             </h2>
-            <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-xl shadow-lg transform hover:scale-105 transition-transform duration-300 px-10 py-6">
-              ¡Haz tu pedido ahora!
-            </Button>
+            <Link href="https://pay.hotmart.com/N101068390H">
+                <Button size="lg" className="bg-[#E5739D] hover:bg-[#D46A90] text-white font-bold text-xl shadow-lg transform hover:scale-105 transition-transform duration-300 px-10 py-6">
+                ¡Haz tu pedido ahora!
+                </Button>
+            </Link>
           </div>
         </section>
       </main>
