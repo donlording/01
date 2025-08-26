@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import Script from "next/script";
 import {
   Accordion,
   AccordionContent,
@@ -126,7 +127,18 @@ export default function Home() {
         
         <section className="py-16 px-4">
           <div className="container mx-auto max-w-2xl">
-            <Card className="bg-white/80 border-2 border-primary shadow-2xl overflow-hidden">
+            <div style={{padding:'177.78% 0 0 0',position:'relative'}}>
+                <iframe 
+                    src="https://player.vimeo.com/video/1113255244?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" 
+                    frameBorder="0" 
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+                    style={{position:'absolute',top:0,left:0,width:'100%',height:'100%'}} 
+                    title="VSL BOLO C LEGENDA">
+                </iframe>
+            </div>
+            <Script src="https://player.vimeo.com/api/player.js" />
+
+            <Card className="bg-white/80 border-2 border-primary shadow-2xl overflow-hidden mt-8">
                 <CardHeader className="text-center p-6 bg-primary/20">
                     <Sparkles className="mx-auto h-12 w-12 text-primary" />
                     <h2 className="font-headline text-3xl md:text-4xl text-gray-800 mt-2">¡Oferta Especial por Tiempo Limitado!</h2>
