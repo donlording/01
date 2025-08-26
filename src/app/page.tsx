@@ -201,7 +201,7 @@ export default function Home() {
             <ShieldCheck size={56} className="text-green-500 mb-4" />
             <h2 className="font-headline text-3xl md:text-4xl mb-4 text-gray-800">Garantía de Satisfacción Total</h2>
             <p className="text-lg max-w-2xl mx-auto text-gray-600">
-              Tu satisfacción es nuestra prioridad. Si por alguna razón no quedas completamente satisfecho con nuestro libro de recetas, puedes solicitar un reembolso completo dentro de los 7 días posteriores a la compra. ¡Compra sin riesgo!
+              Tu satisfacción es nuestra prioridad. Si por alguna razón no quedas completamente satisfecho con nuestro libro de recetas, puedes solicitar un reembolso completo dentro de los 15 días posteriores a la compra. ¡Compra sin riesgo!
             </p>
           </div>
         </section>
