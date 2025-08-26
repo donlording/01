@@ -209,7 +209,7 @@ export default function Home() {
         <section className="py-16 px-4">
             <div className="container mx-auto flex flex-col md:flex-row items-center justify-center gap-8 max-w-4xl">
                 <Avatar className="w-32 h-32">
-                    <AvatarImage src="https://i.postimg.cc/yd8Nrdnj/Chat-GPT-Image-Aug-26-2025-07-45-36-AM.png" alt="Autora del libro" data-ai-hint="latina woman" />
+                    <AvatarImage src="https://i.postimg.cc/50mf1MK0/Chat-GPT-Image-Aug-26-2025-07-56-42-AM.png" alt="Autora del libro" data-ai-hint="latina woman" />
                     <AvatarFallback>CD</AvatarFallback>
                 </Avatar>
                 <div className="text-center md:text-left">
